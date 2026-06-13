@@ -1,0 +1,53 @@
+%implements "chartSource" "C"
+%function ChartConfig(block, system) void
+  %createrecord chartConfiguration { ...
+          executeAtInitialization  0 ...
+  }
+  %return chartConfiguration
+%endfunction
+%function ChartDataMap(block, system) void
+  %createrecord ChartDataElements {\
+    NumChartData   5 \
+    ChartDataDefaults {\
+      RecordType   "ChartData"\
+      Dimensions   []\
+      IsTestPoint  0\
+    }\
+    ChartData {\
+      Name         "output_target_mem"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "Simulink_PID_Controller:54:109-126"\
+    }\
+    ChartData {\
+      Name         "p_mem"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "Simulink_PID_Controller:54:127-132"\
+    }\
+    ChartData {\
+      Name         "i_mem"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "Simulink_PID_Controller:54:133-138"\
+    }\
+    ChartData {\
+      Name         "d_mem"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "Simulink_PID_Controller:54:139-144"\
+    }\
+    ChartData {\
+      Name         "switch_mem"\
+      Description  "EmlPersistent"\
+      SFName       ""\
+      Path         ""\
+      SrcLocation  "Simulink_PID_Controller:54:145-155"\
+    }\
+  }
+  %return ChartDataElements
+%endfunction

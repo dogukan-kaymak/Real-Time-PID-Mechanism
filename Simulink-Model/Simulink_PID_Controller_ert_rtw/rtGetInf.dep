@@ -1,0 +1,14 @@
+rtGetInf.o: \
+ C:\Users\windows\Desktop\Real-Time-PID-Mechanism\Simulink-Model\Simulink_PID_Controller_ert_rtw\rtGetInf.c \
+ C:\Users\windows\Desktop\Real-Time-PID-Mechanism\Simulink-Model\Simulink_PID_Controller_ert_rtw\rtwtypes.h \
+ C:/PROGRA~1/MATLAB/R2025b/extern/include/tmwtypes.h \
+ C:\Users\windows\Desktop\Real-Time-PID-Mechanism\Simulink-Model\Simulink_PID_Controller_ert_rtw\rtGetInf.h \
+ C:\Users\windows\Desktop\Real-Time-PID-Mechanism\Simulink-Model\Simulink_PID_Controller_ert_rtw\rt_nonfinite.h
+
+C:\Users\windows\Desktop\Real-Time-PID-Mechanism\Simulink-Model\Simulink_PID_Controller_ert_rtw\rtwtypes.h:
+
+C:/PROGRA~1/MATLAB/R2025b/extern/include/tmwtypes.h:
+
+C:\Users\windows\Desktop\Real-Time-PID-Mechanism\Simulink-Model\Simulink_PID_Controller_ert_rtw\rtGetInf.h:
+
+C:\Users\windows\Desktop\Real-Time-PID-Mechanism\Simulink-Model\Simulink_PID_Controller_ert_rtw\rt_nonfinite.h:

@@ -1,0 +1,8 @@
+ArduinoPinHandleMap.o: \
+ C:\ProgramData\MATLAB\SupportPackages\R2025b\toolbox\target\supportpackages\arduinobase\src\ArduinoPinHandleMap.cpp \
+ C:/Users/windows/Desktop/Real-Time-PID-Mechanism/Simulink-Model/Simulink_PID_Controller_ert_rtw/rtwtypes.h \
+ C:/PROGRA~1/MATLAB/R2025b/extern/include/tmwtypes.h
+
+C:/Users/windows/Desktop/Real-Time-PID-Mechanism/Simulink-Model/Simulink_PID_Controller_ert_rtw/rtwtypes.h:
+
+C:/PROGRA~1/MATLAB/R2025b/extern/include/tmwtypes.h:
