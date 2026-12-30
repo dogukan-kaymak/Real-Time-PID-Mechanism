@@ -4,6 +4,8 @@
 
 This repository contains the complete hardware design, control algorithms, and user interface for a **Real-Time Model-Based Control** project. It demonstrates the seamless integration of a custom 3D-designed four-bar linkage mechanism with advanced MATLAB/Simulink PID control and a real-time GUI.
 
+<img src="photos/Four_Bar_Mechanism_Hardware.png" width="500" alt="Four-bar mechanism and the MATLAB interface">
+
 ## 🌟 Key Features
 
 * **Model-Based Design (MBD):** A closed-loop PID control system designed entirely within **MATLAB Simulink**, compiled and flashed directly to the hardware using Embedded Coder.

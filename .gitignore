@@ -1,0 +1,7 @@
+# Simulink / Embedded Coder build output
+*_ert_rtw/
+slprj/
+*.slxc
+*.elf
+*.eep
+*.asv

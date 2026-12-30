@@ -4,6 +4,8 @@
 
 Bu depo, tamamen sıfırdan tasarlanmış hareketli bir mekanizmanın (Dört çubuk mekanizması) gerçek zamanlı olarak (Real-Time) kontrol edildiği sistemin mekanik, yazılım ve arayüz (GUI) dosyalarını barındırmaktadır. Proje, ileri düzey **Model Tabanlı Tasarım (Model-Based Design)** tekniklerini sergilemektedir.
 
+<img src="photos/Four_Bar_Mechanism_Hardware.png" width="500" alt="Dört çubuk mekanizması ve MATLAB arayüzü">
+
 ## 🌟 Anahtar Özellikler
 
 * **Model Tabanlı Tasarım (MBD):** Sistemin kapalı çevrim PID denetleyicisi tamamen **MATLAB Simulink** üzerinde modellenmiş ve Embedded Coder (Gömülü Kodlayıcı) sayesinde manuel kod yazılmadan doğrudan donanıma aktarılmıştır.
